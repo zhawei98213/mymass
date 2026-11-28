@@ -18,3 +18,4 @@
 - 基线 `a841e40`，当前验证资料在 `docs/maas-001-bootstrap` 与 [PR #6](https://github.com/zhawei98213/mymass/pull/6)。实现写入从已评审基线的独立 worktree 开始。
 - 已用 Go 1.26.10、Bun 1.4.4 和独立 SQLite 完成启动、初始化、普通用户 Key、OpenAI 兼容回环渠道、正常扣费与失败退款。正常请求预扣 38，净扣 14；503 预扣 38 后恢复。用量日志、余额与倍率复算见 [MAAS-004 验证报告](../docs/mymass/reports/MAAS-004.md)。
 - 本地模拟覆盖了编号 1–4 的关键路径。真实授权测试渠道、流式请求和实际供方成本仍待验收。下一步由功能开发与本地验证会话确认可用测试渠道及费用预算，凭据只通过项目约定的受控方式提供。
+- 开发接续从 [PR #6](https://github.com/zhawei98213/mymass/pull/6) 合并后的 `main` 建独立 worktree，先复跑隔离回环案例，再进入授权测试渠道验收。使用 Go 1.26.10、Bun 和仓库锁文件。

@@ -9,7 +9,7 @@ flowchart LR
 
 | 状态 | 任务 | 推进会话 | 依赖或阻塞 | 下一步 |
 | --- | --- | --- | --- | --- |
-| 待评审 | [MAAS-001 基线与项目文档](../../tasks/MAAS-001-bootstrap.md) | PR 与版本 | [PR #6 为草稿](https://github.com/zhawei98213/mymass/pull/6) | 复核基线树、报告与 CI 结果 |
+| 待评审 | [MAAS-001 开发基线与 maas 品牌](../../tasks/MAAS-001-bootstrap.md) | PR 与版本 | [PR #6](https://github.com/zhawei98213/mymass/pull/6) | 复核基线、品牌验证与 CI 结果 |
 | 进行中 | [MAAS-002 调用与扣费](../../tasks/MAAS-002-baseline.md) | 功能开发与本地验证 | 已有隔离模拟验证，真实测试渠道待确认 | 接续验证结果，准备经授权的测试渠道验收 |
 | 待办 | [MAAS-003 充值售卖与对账](../../tasks/MAAS-003-sales.md) | 产品设计与项目资产 | 依赖 MAAS-002 和测试支付通道 | 确认通道、币种和对账口径 |
 | 待评审 | [MAAS-004 协作机制](../../tasks/MAAS-004-collaboration.md) | PR 与版本 | GitHub Projects 写入入口待连通 | 评审已实测的地图与协作规则 |

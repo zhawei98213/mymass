@@ -1,8 +1,10 @@
 <div align="center">
 
-![new-api](/web/public/logo.png)
+<img src="./web/public/logo.png" width="96" height="96" alt="maas">
 
-# New API
+# maas
+
+maas fournit un accès aux API de modèles facturé à l’usage. Le projet s’appuie sur [New API](https://github.com/QuantumNous/new-api). La documentation ci-dessous décrit la passerelle héritée.
 
 **Une passerelle IA pour les modèles, les applications et les agents**
 

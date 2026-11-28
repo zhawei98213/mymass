@@ -89,6 +89,29 @@ afterEach(() => {
   useSystemConfigStore.setState(useSystemConfigStore.getInitialState(), true)
 })
 
+describe('system branding from status', () => {
+  test.each([
+    [{}, 'maas', '/logo.png'],
+    [
+      { system_name: 'Operator', logo: 'https://example.com/operator.png' },
+      'Operator',
+      'https://example.com/operator.png',
+    ],
+  ])(
+    'uses defaults for missing options and honors configured branding (%j)',
+    async (status, systemName, logo) => {
+      apiClient.get = async () => ({ data: { success: true, data: status } })
+
+      await ensureStatus(createQueryClient())
+
+      expect(useSystemConfigStore.getState().config).toMatchObject({
+        systemName,
+        logo,
+      })
+    }
+  )
+})
+
 describe('shared status query deduplication', () => {
   test.each(['cold', 'stale'] as const)(
     'deduplicates %s cache requests across guards and hook consumers',

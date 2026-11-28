@@ -4,6 +4,8 @@
 
 ## 账户、配置与调用
 
+产品默认显示为 `maas`。浏览器标题和 favicon 由前端构建产物提供，站点可通过系统信息设置自定义名称和 Logo。默认 Web Logo 位于 [web/public/logo.png](../../web/public/logo.png)，桌面构建使用 [electron/icon.png](../../electron/icon.png)。
+
 | 能力 | UI 与 API | 源码与数据边界 | 已验证及改动后复验 |
 | --- | --- | --- | --- |
 | 启动与初始化 | [初始化页](../../web/src/routes/setup/index.tsx) · `GET /api/status` · `GET/POST /api/setup` | [启动与嵌入前端](../../main.go) · [Web 路由](../../router/web-router.go) · [初始化控制器](../../controller/setup.go) · [初始化记录](../../model/setup.go) | Intel Mac 源码构建、首页及 JS/CSS 返回 200，SQLite 新库创建管理员。部署、数据库类型或初始化变更后，用空库和有数据的库分别重启。 |

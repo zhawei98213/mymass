@@ -1,8 +1,10 @@
 <div align="center">
 
-![new-api](/web/public/logo.png)
+<img src="./web/public/logo.png" width="96" height="96" alt="maas">
 
-# New API
+# maas
+
+maas provides pay-as-you-go access to model APIs. Built on [New API](https://github.com/QuantumNous/new-api). The documentation below describes the inherited gateway.
 
 **An AI gateway for models, applications, and agents**
 
