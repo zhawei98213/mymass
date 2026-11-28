@@ -9,6 +9,6 @@
 | 远程 main | 通过 | 推送后 `git ls-remote --exit-code origin refs/heads/main` 返回快照提交 `a841e4010b3a20f14a1521379f155b6f44163423`。 |
 | 功能地图 | 通过 | 按固定 SHA 核对管理路由、中继、分发、计费、充值和部署文件，逐条检查文档相对链接。 |
 | 应用运行 | 待验证 | `go test ./...` 在解析 `go.mod` 时退出。本机 Go 1.16.1，源码要求 Go 1.26.10，Docker 和 Bun 未检测到。 |
-| GitHub PR | 待评审 | 文档分支为 `docs/maas-001-bootstrap`，评审与 CI 状态见 [仓库 PR 列表](https://github.com/zhawei98213/mymass/pulls)。 |
+| GitHub PR | 待创建 | 文档分支已推送。[创建 PR](https://github.com/zhawei98213/mymass/compare/main...docs/maas-001-bootstrap?expand=1)。GitHub 连接器返回 403，本机 HTTPS 凭据被 GitHub 拒绝。 |
 
 基线提交是与上游 Git 树一致的独立源码快照，提交说明记录上游 SHA。文档 PR 可关闭，合并后可用回退提交撤销。应用运行由 [MAAS-002](../../../tasks/MAAS-002-baseline.md) 验证，支付与售卖由 [MAAS-003](../../../tasks/MAAS-003-sales.md) 验证。
