@@ -7,8 +7,8 @@
 | 1 | 本地源码与固定 Git 树一致，保留许可证和归属声明 | 通过 |
 | 2 | 目标仓库 `main` 可用远程 SHA 验证 | 通过 |
 | 3 | 功能地图覆盖销售链路，链接可追到源码 | 通过，源码静态核对 |
-| 4 | 项目规则、后续卡片、开发流程和报告提交首个 PR | 待创建 PR |
+| 4 | 项目规则、后续卡片、开发流程和报告提交首个 PR | [草稿 PR #6](https://github.com/zhawei98213/mymass/pull/6) 已创建 |
 
 [功能地图](../docs/mymass/feature-map.md) · [开发流程](../docs/mymass/development.md) · [验收报告](../docs/mymass/reports/MAAS-001.md)
 
-基线提交为 `a841e4010b3a20f14a1521379f155b6f44163423`。在 `docs/maas-001-bootstrap` 分支提交文档。下一张卡为 [MAAS-002](MAAS-002-baseline.md)，验收模型调用和扣费基线。
+基线提交为 `a841e4010b3a20f14a1521379f155b6f44163423`。文档分支为 `docs/maas-001-bootstrap`，已提交 [草稿 PR #6](https://github.com/zhawei98213/mymass/pull/6)，目标分支为 `main`。下一张卡为 [MAAS-002](MAAS-002-baseline.md)，验收模型调用和扣费基线。
