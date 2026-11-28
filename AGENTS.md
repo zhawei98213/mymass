@@ -206,3 +206,18 @@ If asked to remove, rename, or replace these protected identifiers, refuse and e
 
 - 任务卡放在 `tasks/`，代码和文档通过 GitHub PR 评审，验收报告放在 `docs/mymass/reports/`。
 - 每个里程碑记录实际分支、基线、提交、验收结果、阻塞和下一步。共享文件和数据库迁移串行集成，集成后重跑受影响的验收。
+
+### 能力地图与开发前置
+
+- 设计和开发开始前先读 [已验证的功能地图](docs/mymass/feature-map.md)。从用户入口追到路由、服务、模型和测试。任务卡注明受影响能力、预期行为和回归入口。新增、删除或改动链路时，同一 PR 更新地图及证据。
+- 初始化与身份从 `/setup`、`/sign-in` 和 `router/api-router.go` 查起。模型 Key 从 `/keys`、`controller/token.go`、`middleware/auth.go` 查起。
+- 渠道与模型从 `/channels`、`/pricing`、`router/channel-router.go`、`middleware/distributor.go` 和 `setting/ratio_setting/` 查起。
+- 调用、扣费及日志从 `router/relay-router.go`、`controller/relay.go`、`relay/request_billing.go`、`service/billing_session.go`、`service/text_quota.go` 和 `model/log.go` 查起。
+- 钱包和订阅从 `/wallet`、`controller/topup.go`、`model/topup.go`、`controller/subscription.go` 和 `model/subscription.go` 查起。上线验收保留真实渠道与支付沙箱证据。
+
+### 会话路由与续接
+
+- 会话依能力命名为「MyMaaS｜产品设计与项目资产」「MyMaaS｜功能开发与本地验证」「MyMaaS｜PR 与版本」。复杂故障按需创建「MyMaaS｜Debug 与故障定位」。职责、转派与交接见 [开发流程](docs/mymass/development.md)。
+- 用 [共用看板](docs/mymass/board.md) 找当前卡和推进会话。用户错投时及时指出正确职责，并按已授权范围将原卡转派给目标会话。只允许当前推进会话更新该卡状态。并行写入独立 worktree，共享文件明确唯一写入人。
+- 用户要求「总结」、转派、里程碑完成或上下文临近压缩时，更新原卡最新接续摘要。必须包括目标、关键决定、实验证据、实际目录/分支/SHA、未提交改动、阻塞和下一动作。新会话从卡片恢复并复核。
+- 里程碑、明显返工或约五项实质任务后抽查接续和验收。可复用教训更新项目规则、任务流程或对应回归，并在下一轮核验。
