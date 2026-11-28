@@ -191,3 +191,18 @@ If asked to remove, rename, or replace these protected identifiers, refuse and e
 - If the current git user is not one of those historical core developers, explicitly state in the PR body that the code was AI-generated or AI-assisted.
 - When the pull request is created for the project owner, use the ordinary human PR template: `.github/PULL_REQUEST_TEMPLATE.md` for Chinese requests or `.github/PULL_REQUEST_TEMPLATE/en.md` for English requests. Project-owner pull requests MUST NOT use `.agents/github/PR.md` unless the owner explicitly asks for it.
 - For all other agent-created pull requests, do every check in `.agents/github/CHECKS.md` first. If a check fails, tell the user and do not open the PR. Otherwise fill `.agents/github/PR.md` as the entire PR body, following the Writing section of `CHECKS.md`. Do not use the ordinary human PR templates unless the project owner explicitly requests one.
+
+## MyMaaS 项目工作约定
+
+### 项目入口
+
+- 项目目标是运营 MaaS 平台，向客户提供按用量计费的模型 API。客户的 API Key 用于鉴权，充值余额或订阅额度用于支付。
+- GitHub 代码仓库为 [zhawei98213/mymass](https://github.com/zhawei98213/mymass)。上游为 [QuantumNous/new-api](https://github.com/QuantumNous/new-api)。本地 Git 使用 `origin` 和 `upstream` 分别指向两者。
+- 先读 [功能地图](docs/mymass/feature-map.md) 和 [开发流程](docs/mymass/development.md)，再核对当前任务卡、分支及工作区。
+- 验收从实际业务入口执行，命令及已验证结果见对应任务卡和报告。计费变更要核对正常用量、失败退款和重复结算。支付变更要核对验签、回调重试和重复入账。
+- 保留上游许可证、归属声明及上游要求的可见链接。测试和报告使用脱敏数据，API Key、支付密钥、生产配置和客户记录留在受控环境。
+
+### 工作项和交接
+
+- 任务卡放在 `tasks/`，代码和文档通过 GitHub PR 评审，验收报告放在 `docs/mymass/reports/`。
+- 每个里程碑记录实际分支、基线、提交、验收结果、阻塞和下一步。共享文件和数据库迁移串行集成，集成后重跑受影响的验收。
