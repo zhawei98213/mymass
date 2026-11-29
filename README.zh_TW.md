@@ -1,8 +1,10 @@
 <div align="center">
 
-![new-api](/web/public/logo.png)
+<img src="./web/public/logo.png" width="96" height="96" alt="maas">
 
-# New API
+# maas
+
+maas 提供按用量計費的模型 API，基於 [New API](https://github.com/QuantumNous/new-api)。下文說明繼承的閘道功能。
 
 **連接模型、應用程式與 Agent 的 AI 閘道**
 

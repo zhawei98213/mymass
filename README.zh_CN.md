@@ -1,8 +1,10 @@
 <div align="center">
 
-![new-api](/web/public/logo.png)
+<img src="./web/public/logo.png" width="96" height="96" alt="maas">
 
-# New API
+# maas
+
+maas 提供按量计费的模型 API，基于 [New API](https://github.com/QuantumNous/new-api)。下文说明继承的网关功能。
 
 **连接模型、应用与 Agent 的 AI 网关**
 

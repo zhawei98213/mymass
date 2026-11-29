@@ -1,8 +1,10 @@
 <div align="center">
 
-![new-api](/web/public/logo.png)
+<img src="./web/public/logo.png" width="96" height="96" alt="maas">
 
-# New API
+# maas
+
+maas はモデル API を従量課金で提供します。[New API](https://github.com/QuantumNous/new-api) をベースとしており、以下は継承したゲートウェイの説明です。
 
 **モデル、アプリケーション、Agent をつなぐ AI ゲートウェイ**
 
